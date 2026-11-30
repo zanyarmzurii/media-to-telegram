@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nardina Mîdyayê bo Telegram</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section id="login" class="card" hidden>
+      <div class="logo">🔐</div>
+      <h1>Têketin</h1>
+      <p class="sub">Navê bikarhêner û şîfre binivîse bo vekirina siteyê.</p>
+      <form id="loginForm" autocomplete="off">
+        <label for="loginUser">Navê bikarhêner</label>
+        <input id="loginUser" type="text" dir="ltr" autocomplete="username" />
+        <label for="loginPass">Şîfre</label>
+        <input id="loginPass" type="password" dir="ltr" autocomplete="current-password" />
+        <button type="submit">Bikeve</button>
+        <p id="loginErr" class="login-err" hidden></p>
+      </form>
+    </section>
+
+    <div id="app" hidden>
+    <header>
+      <div class="logo">📤</div>
+      <h1>Nardina Mîdyayê bo Telegram</h1>
+      <p class="sub">Lînka malperekê binivîse — wêne, vîdyo û deng bi xweber tên daxistin û rasterast bo Telegram tên şandin.</p>
+    </header>
+
+    <section class="card">
+      <form id="form" autocomplete="off">
+        <label for="url">Lînka malperê <span class="req">*</span></label>
+        <input id="url" type="text" placeholder="https://example.com/page" required dir="ltr" />
+
+        <div class="row">
+          <div class="field">
+            <label for="token">Tokenê Bot <span class="opt">(vebijarî)</span></label>
+            <input id="token" type="text" placeholder="123456:ABC..." dir="ltr" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="chat">Chat ID <span class="opt">(vebijarî)</span></label>
+            <input id="chat" type="text" placeholder="@kanal yan -100123..." dir="ltr" autocomplete="off" />
+          </div>
+        </div>
+
+        <div id="cfgNote" class="note" hidden></div>
+
+        <div id="authField" class="field" hidden>
+          <label for="authkey">Kilîla parastinê <span class="req">*</span></label>
+          <input id="authkey" type="password" placeholder="AUTH_KEY..." dir="ltr" autocomplete="off" />
+        </div>
+
+        <button id="sendBtn" type="submit">🚀 Bişîne Telegram</button>
+      </form>
+    </section>
+
+    <section id="status" class="card" hidden>
+      <div class="status-head">
+        <h2 id="statusMsg">...</h2>
+        <span id="counter" class="counter"></span>
+      </div>
+      <div class="bar"><div id="barFill" class="bar-fill"></div></div>
+      <ul id="results" class="results"></ul>
+    </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
